@@ -8,7 +8,8 @@ type ProgressBarProps = {
 };
 
 export const ProgressBar: React.FC<ProgressBarProps> = ({
-  page, totalPages
+  page,
+  totalPages
 }) => {
   const ref = useRef<HTMLDivElement>(null);
 

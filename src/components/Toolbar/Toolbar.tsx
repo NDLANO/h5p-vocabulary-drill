@@ -47,7 +47,10 @@ export const Toolbar: React.FC<ToolbarProps> = ({
 
   const answerModeAriaLiveText = t('changedAnswerModeAria');
   const languageModeAriaLiveText = getLanguageModeAria(
-    activeLanguageMode, t('changedLanguageModeAria'), sourceLanguageCode, targetLanguageCode
+    activeLanguageMode,
+    t('changedLanguageModeAria'),
+    sourceLanguageCode,
+    targetLanguageCode
   );
   const languageModeAria = getLanguageModeAria(
     activeLanguageMode,

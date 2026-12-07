@@ -335,7 +335,8 @@ describe('Vocabulary drill utils', () => {
     it('should parse several words correct with variants and tips (fillIn)', () => {
       const words = [
         'ocean/sea:boats go on it,sjø/hav:båter kjører på det',
-        'fire/heat:very varm,ild/brann:veldig varmt', 'sky/cloud:above us,himmel/sky:over oss'
+        'fire/heat:very varm,ild/brann:veldig varmt',
+        'sky/cloud:above us,himmel/sky:over oss'
       ];
       const showTips = true;
 
@@ -353,7 +354,8 @@ describe('Vocabulary drill utils', () => {
     it('should parse several words correct with variants and tips (dragText)', () => {
       const words = [
         'ocean/sea:boats go on it,sjø/hav:båter kjører på det',
-        'fire/heat:very varm,ild/brann:veldig varmt', 'sky/cloud:above us,himmel/sky:over oss'
+        'fire/heat:very varm,ild/brann:veldig varmt',
+        'sky/cloud:above us,himmel/sky:over oss'
       ];
       const showTips = true;
 

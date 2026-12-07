@@ -126,7 +126,12 @@ function createFillIn(
 ) {
   const { sourceLanguage, targetLanguage } = params;
   const fillInWords = parseSourceAndTarget(
-    words, showTips, AnswerModeType.FillIn, languageMode, sourceLanguage, targetLanguage
+    words,
+    showTips,
+    AnswerModeType.FillIn,
+    languageMode,
+    sourceLanguage,
+    targetLanguage
   );
 
   const fillInParams = {
@@ -225,7 +230,9 @@ export const VocabularyDrill: FC<VocabularyDrillProps> = ({
   const showNextButton = (page + 1) * numberOfWordsToShow < totalNumberOfWords;
 
   const pickedWords = pickWords(
-    words, multiplePages ? page : 0, numberOfWordsToShow
+    words,
+    multiplePages ? page : 0,
+    numberOfWordsToShow
   );
 
   const totalContentPages = totalPages - 1; // subtract 1 for score page
@@ -478,7 +485,8 @@ export const VocabularyDrill: FC<VocabularyDrillProps> = ({
       const introductionDOM = wrapper.querySelector('.h5p-question-introduction');
       if (introductionDOM) {
         introductionDOM.classList.toggle(
-          'display-none', hasNoInnerText(introductionDOM)
+          'display-none',
+          hasNoInnerText(introductionDOM)
         );
       }
 
