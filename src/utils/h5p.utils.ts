@@ -111,8 +111,8 @@ export const bubbleUp = (
 // Bubble H5PEvents down from main H5P instance.
 export const bubbleDown = (
   origin: H5PContentTypeExtended,
-  eventName: string, targets:
-  Array<H5PContentType>
+  eventName: string,
+  targets: Array<H5PContentType>
 ) => {
   origin.on(eventName, (event: H5PEvent) => {
     if (origin.bubblingUpwards) {
