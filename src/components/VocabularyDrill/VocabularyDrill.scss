@@ -68,34 +68,45 @@
         align-items: center;
         column-gap: var(--h5p-theme-spacing-s);
         display: grid;
-        grid-template-columns: repeat(3, max-content);
+        grid-template-columns: repeat(3, minmax(1rem, 1fr));
         row-gap: var(--h5p-theme-spacing-xxs);
 
         .h5p-vocabulary-drill-grid-title {
-          line-height: var(--h5p-theme-spacing-xl);
+          align-self: start;
+          line-height: 1;
+          overflow-wrap: anywhere;
+          padding-block-start: var(--h5p-theme-spacing-s);
         }
 
         & > span:not(.h5p-input-wrapper, .h5p-correct-answer) {
+          align-self: start;
           grid-column-start: 1;
+          line-height: 1;
+          min-width: 0;
+          overflow-wrap: anywhere;
         }
 
         & > span.h5p-input-wrapper {
+          align-self: start;
           grid-column-start: 2;
         }
 
         & > span.h5p-correct-answer {
+          align-self: start;
           grid-column-start: 3;
+          overflow-wrap: anywhere;
         }
 
         /* Make all inputs the same width */
         .h5p-text-input {
           box-sizing: border-box;
-          width: calc(10 * var(--h5p-theme-font-size-m)) !important; /* width is set in JavaScript by h5p-blanks */
+          min-width: min(6rem, 100%);
+          width: min(calc(10 * var(--h5p-theme-font-size-m)), 100%) !important; /* width is set in JavaScript by h5p-blanks */
         }
 
         /* Make sure inputs ::after follows input */
         .h5p-input-wrapper {
-          width: fit-content;
+          width: min(calc(10 * var(--h5p-theme-font-size-m)), 100%);
         }
 
         /* Create a bottom border to the correct answer */
